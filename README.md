@@ -17,6 +17,9 @@ Cross-compile from Linux (needs mingw-w64):
     rustup target add x86_64-pc-windows-gnu
     cargo build --release --target x86_64-pc-windows-gnu
 
+## Showcase
+<img width="662" height="592" alt="image" src="https://github.com/user-attachments/assets/d5e1a501-0de4-4ebc-8c2f-a3a0608b3d03" />
+
 ## Credits / licenses
 This project does not bundle third-party binaries. At runtime it downloads:
 - yt-dlp (Unlicense) - https://github.com/yt-dlp/yt-dlp
