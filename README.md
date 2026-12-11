@@ -40,4 +40,4 @@ Only download content you own or have permission to download, and follow the ter
 You are responsible for how you use this tool.
 
 ## License
-MIT (see LICENSE)
+GNU v3 (see LICENSE)
